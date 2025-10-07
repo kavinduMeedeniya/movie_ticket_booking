@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.movie-card, .news-card, .feedback-card, .offer-card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+    width: 200px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.movie-card img, .news-card img, .offer-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.movie-poster, .news-image, .offer-image {
+    max-width: 100%;
+    height: auto;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input, .form-group textarea, .form-group select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.form-group .showtime-input {
+    margin-bottom: 5px;
+    width: 250px; /* Fixed width for datetime-local inputs */
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.seat {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    text-align: center;
+    line-height: 30px;
+    cursor: pointer;
+}
+
+.seat.booked {
+    background-color: #dc3545;
+    color: white;
+    cursor: not-allowed;
+}
+
+.seat.selected {
+    background-color: #28a745;
+    color: white;
+}
+
+.booking-table, .movie-table, .news-table, .feedback-table, .offer-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.booking-table th, .booking-table td, .movie-table th, .movie-table td, .news-table th, .news-table td, .feedback-table th, .feedback-table td, .offer-table th, .offer-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.booking-table th, .movie-table th, .news-table th, .feedback-table th, .offer-table th {
+    background-color: #f2f2f2;
+}
+
+.booking-table tr:nth-child(even), .movie-table tr:nth-child(even), .news-table tr:nth-child(even), .feedback-table tr:nth-child(even), .offer-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.booking-table tr:hover, .movie-table tr:hover, .news-table tr:hover, .feedback-table tr:hover, .offer-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.search-form, .filter-form, .login-form, .feedback-form {
+    margin-bottom: 20px;
+}
+
+.search-form input, .filter-form input, .login-form input, .feedback-form input, .feedback-form textarea {
+    padding: 8px;
+    margin-right: 10px;
+}
+
+.movie-grid, .news-grid, .feedback-grid, .offer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.error {
+    color: #dc3545;
+    margin-bottom: 10px;
+}
